@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahil Singh Rana - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <span class="site-name">Sahil Singh Rana</span>
+      <div class="menu">
+        <a href="index.html" class="current">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="profile-card intro-box">
+      <img class="avatar" src="images/my-photo.jpg" alt="Photo of Sahil Singh Rana">
+      <div>
+        <h1>Sahil Singh Rana</h1>
+        <p>Hi, I am Sahil Singh Rana. I am a B.Tech student currently pursuing Computer Science and Engineering at Graphic Era Deemed University. I am from Thakurpur, Premnagar, Dehradun, and I am currently learning programming and exploring different areas of technology.</p>
+        <p><a href="profile.html">View My Profile</a></p>
+      </div>
+    </section>
+
+    <section class="greeting-box">
+      <h2>Say Hello</h2>
+      <p>Type your name and click the button to see a welcome message.</p>
+      <input type="text" class="box" id="visitorName" placeholder="Your name">
+      <input type="button" class="btn-primary" value="Show Greeting" onclick="showGreeting()">
+      <p id="greetingMessage"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Sahil Singh Rana</p>
+    <p>Thank you for visiting my website.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

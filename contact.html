@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahil Singh Rana - Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <span class="site-name">Sahil Singh Rana</span>
+      <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="contact.html" class="current">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact Me</h1>
+
+    <section>
+      <h2>Contact Information</h2>
+      <ul>
+        <li>Email: <a href="mailto:sahillrana2026@gmail.com">sahillrana2026@gmail.com</a></li>
+        <li>GitHub: <a href="https://github.com/sahill-rana" target="_blank">github.com/sahill-rana</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Send a Message</h2>
+
+      <form id="contactForm" onsubmit="sendMessage(event)">
+        <p>Your Name<br>
+        <input type="text" class="box" id="name" name="name" placeholder="Enter your name" required></p>
+
+        <p>Your Email<br>
+        <input type="text" class="box" id="email" name="email" placeholder="Enter your email" required></p>
+
+        <p>Message<br>
+        <textarea class="box" id="message" name="message" rows="5" placeholder="Write your message here" required></textarea></p>
+
+        <input type="submit" class="btn-primary" value="Send Message">
+      </form>
+
+      <p id="formSuccess"></p>
+    </section>
+
+    <p class="back-home"><a href="index.html">Back to Home</a></p>
+  </main>
+
+  <footer>
+    <p>Sahil Singh Rana</p>
+    <p>Thank you for visiting my website.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
